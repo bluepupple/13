@@ -12,12 +12,11 @@ int main(void) {
     }
 
     for (i = 0; i < 26; i++) {
-        pc[i] = 'a' + i;
+        pc[i] = 'a' +i;
     }
 
-    pc[i] = '\0';
+    pc[i] = 0;
     printf("%s\n", pc);
     free(pc);
-
     return 0;
 }
