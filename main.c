@@ -5,7 +5,7 @@
 
 struct Book {
     int number;
-    char title[10];
+    char title[20];
 };
 
 int main(void) {
